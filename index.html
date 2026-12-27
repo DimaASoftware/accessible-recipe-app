@@ -8,24 +8,32 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <main>
     <h1>Lemon Garlic Pasta</h1>
 
-    <label for="servings">Number of servings:</label>
-    <input id="servings" type="number" min="1" max="12" value="2">
+    <nav aria-label="Recipe navigation">
+      <a href="#ingredients">Ingredients</a> |
+      <a href="#instructions">Instructions</a>
+    </nav>
 
-    <section>
+    <section id="ingredients">
       <h2>Ingredients</h2>
-      <ul>
+
+      <label for="servings">Number of servings:</label>
+      <input id="servings" type="number"
+             min="1" max="12" value="2">
+
+      <ul aria-live="polite" aria-atomic="true">
         <li>200 g pasta</li>
         <li>2 garlic cloves</li>
         <li>2 tbsp olive oil</li>
         <li>1 lemon</li>
       </ul>
+
+      <a href="#instructions">Go to instructions</a>
     </section>
 
-    <section>
+    <section id="instructions">
       <h2>Instructions</h2>
       <ol>
         <li>Boil the pasta.</li>
@@ -33,6 +41,8 @@
         <li>Add the pasta and lemon juice.</li>
         <li>Mix and serve.</li>
       </ol>
+
+      <a href="#ingredients">Back to ingredients</a>
     </section>
   </main>
 
