@@ -5,7 +5,7 @@ A responsive recipe website featuring Lemon Garlic Pasta with adjustable serving
 
 ## Live Website
 
-https://dimasoftware.github.io/accessible-recipe-app/
+https://dimaasoftware.github.io/accessible-recipe-app/
 
 ## Features
 
